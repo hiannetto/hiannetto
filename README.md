@@ -10,7 +10,6 @@ Atuação desde 2020 no suporte, manutenção e evolução de sistema ERP própr
 - Integração com APIs de e-commerce e marketplaces (Mercado Livre e Nuvemshop)
 - Levantamento de requisitos, testes, implantação de novos módulos e suporte aos usuários
 - Acesso: https://guiagestor.com.br
-*Código privado por pertencer à empresa.*
 
 ### psi-erp — Gestão para clínica de psicologia
 Sistema web para gestão de rotina clínica e administrativa de psicólogos, em desenvolvimento.
